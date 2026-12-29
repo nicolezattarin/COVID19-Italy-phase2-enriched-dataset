@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Calendar of the restriction colour of each Italian region, one row per region" width="100%" />
+  <img src="assets/cover.png" alt="Cover: a relief map of Italy with coloured regions" width="100%" />
 </p>
 
 # COVID19-Italy-phase2-enriched-dataset
